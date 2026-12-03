@@ -1,0 +1,197 @@
+[
+  {
+    "model": "sytm.user",
+    "pk": 1,
+    "fields": {
+      "username": "demo-user",
+      "email": "demo@example.com",
+      "password": "demo-password",
+      "display_name": "Demo User"
+    }
+  },
+  {
+    "model": "sytm.venue",
+    "pk": 1,
+    "fields": {
+      "name": "Riverside Arena",
+      "address": "123 River Street, Springfield"
+    }
+  },
+  {
+    "model": "sytm.event",
+    "pk": 1,
+    "fields": {
+      "venue": 1,
+      "date": "2026-12-31T19:30:00Z",
+      "name": "New Year's Eve Concert"
+    }
+  },
+  {
+    "model": "sytm.area",
+    "pk": 1,
+    "fields": {
+      "venue": 1,
+      "name": "North Lawn"
+    }
+  },
+  {
+    "model": "sytm.lawnarea",
+    "pk": 1,
+    "fields": {
+      "capacity": 100
+    }
+  },
+  {
+    "model": "sytm.eventlawnarea",
+    "pk": 1,
+    "fields": {
+      "event": 1,
+      "price": "15.00"
+    }
+  },
+  {
+    "model": "sytm.area",
+    "pk": 2,
+    "fields": {
+      "venue": 1,
+      "name": "South Lawn"
+    }
+  },
+  {
+    "model": "sytm.lawnarea",
+    "pk": 2,
+    "fields": {
+      "capacity": 75
+    }
+  },
+  {
+    "model": "sytm.eventlawnarea",
+    "pk": 2,
+    "fields": {
+      "event": 1,
+      "price": "12.50"
+    }
+  },
+  {
+    "model": "sytm.area",
+    "pk": 3,
+    "fields": {
+      "venue": 1,
+      "name": "Main Grandstand"
+    }
+  },
+  {
+    "model": "sytm.seatedarea",
+    "pk": 3,
+    "fields": {}
+  },
+  {
+    "model": "sytm.eventseatedarea",
+    "pk": 3,
+    "fields": {
+      "event": 1
+    }
+  },
+  {
+    "model": "sytm.seat",
+    "pk": 1,
+    "fields": {
+      "area": 3,
+      "row_number": "A",
+      "seat_number": "1"
+    }
+  },
+  {
+    "model": "sytm.eventseat",
+    "pk": 1,
+    "fields": {
+      "event_seated_area": 3,
+      "price": "45.00"
+    }
+  },
+  {
+    "model": "sytm.seat",
+    "pk": 2,
+    "fields": {
+      "area": 3,
+      "row_number": "A",
+      "seat_number": "2"
+    }
+  },
+  {
+    "model": "sytm.eventseat",
+    "pk": 2,
+    "fields": {
+      "event_seated_area": 3,
+      "price": "45.00"
+    }
+  },
+  {
+    "model": "sytm.seat",
+    "pk": 3,
+    "fields": {
+      "area": 3,
+      "row_number": "A",
+      "seat_number": "3"
+    }
+  },
+  {
+    "model": "sytm.eventseat",
+    "pk": 3,
+    "fields": {
+      "event_seated_area": 3,
+      "price": "45.00"
+    }
+  },
+  {
+    "model": "sytm.seat",
+    "pk": 4,
+    "fields": {
+      "area": 3,
+      "row_number": "B",
+      "seat_number": "1"
+    }
+  },
+  {
+    "model": "sytm.eventseat",
+    "pk": 4,
+    "fields": {
+      "event_seated_area": 3,
+      "price": "55.00"
+    }
+  },
+  {
+    "model": "sytm.seat",
+    "pk": 5,
+    "fields": {
+      "area": 3,
+      "row_number": "B",
+      "seat_number": "2"
+    }
+  },
+  {
+    "model": "sytm.eventseat",
+    "pk": 5,
+    "fields": {
+      "event_seated_area": 3,
+      "price": "55.00"
+    }
+  },
+  {
+    "model": "sytm.seat",
+    "pk": 6,
+    "fields": {
+      "area": 3,
+      "row_number": "B",
+      "seat_number": "3"
+    }
+  },
+  {
+    "model": "sytm.eventseat",
+    "pk": 6,
+    "fields": {
+      "event_seated_area": 3,
+      "price": "55.00"
+    }
+  }
+]

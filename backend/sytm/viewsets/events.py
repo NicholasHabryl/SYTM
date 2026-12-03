@@ -304,6 +304,8 @@ class EventViewSet(
                             {'detail': f'Not enough capacity in lawn area {lawn_id}.'},
                             status=status.HTTP_400_BAD_REQUEST,
                         )
+                    
+                # Do additional check here to make sure that users have funds
 
                 PurchasedSeat.objects.bulk_create([
                     PurchasedSeat(
@@ -320,6 +322,8 @@ class EventViewSet(
                     )
                     for reserved in reserved_lawn_areas
                 ])
+
+                # Send Email to user here with information
 
                 reserved_seats_pks = [reserved.pk for reserved in reserved_seats]
                 reserved_lawn_pks = [reserved.pk for reserved in reserved_lawn_areas]

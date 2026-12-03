@@ -49,7 +49,7 @@ class BaseTestClass(TestCase):
             event_seated_area=seated_area,
             price='25.00',
         )
-        lawn = EventLawnArea.objects.create(
+        reserved_lawn = EventLawnArea.objects.create(
             venue=venue,
             name='North Lawn',
             capacity=100,
@@ -70,7 +70,7 @@ class BaseTestClass(TestCase):
         )
         ReservedLawnArea.objects.create(
             reservation=reservation,
-            event_lawn_area=lawn,
+            event_lawn_area=reserved_lawn,
             spots_reserved=30,
         )
 
